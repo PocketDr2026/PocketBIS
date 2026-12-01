@@ -1,0 +1,445 @@
+{
+ "formats": {
+  "ITEM_CLASSES_ALLOWED": "Classes: %s",
+  "ITEM_MIN_LEVEL": "Requires Level %d",
+  "ITEM_RACES_ALLOWED": "Races: %s",
+  "ITEM_REQ_REPUTATION": "Requires %s - %s",
+  "ITEM_REQ_SKILL": "Requires %s"
+ },
+ "observations": {
+  "6748": {
+   "PRIEST-Horde": {
+    "bindType": 1,
+    "classID": 4,
+    "equipLoc": "INVTYPE_FINGER",
+    "exists": true,
+    "itemID": 6748,
+    "itemLevel": 32,
+    "itemSubType": "Miscellaneous",
+    "itemType": "Armor",
+    "loaded": true,
+    "minLevel": 0,
+    "name": "Monkey Ring",
+    "quality": 2,
+    "stats": {
+     "ITEM_MOD_AGILITY_SHORT": 5,
+     "ITEM_MOD_SPIRIT_SHORT": 5
+    },
+    "subclassID": 0,
+    "tooltip": [
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0.1176470592617989,
+      "text": "Monkey Ring"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Binds when picked up"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Finger"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+5 Agility"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+5 Spirit"
+     },
+     {
+      "b": 0,
+      "g": 0.8235294222831726,
+      "r": 1,
+      "text": ""
+     }
+    ],
+    "observer": {
+     "build": "71139",
+     "class": "PRIEST",
+     "classLocal": "Priest",
+     "date": "2026-11-30",
+     "faction": "Horde",
+     "level": 56
+    },
+    "ingested": "2026-11-30"
+   }
+  },
+  "6749": {
+   "PRIEST-Horde": {
+    "bindType": 1,
+    "classID": 4,
+    "equipLoc": "INVTYPE_FINGER",
+    "exists": true,
+    "itemID": 6749,
+    "itemLevel": 32,
+    "itemSubType": "Miscellaneous",
+    "itemType": "Armor",
+    "loaded": true,
+    "minLevel": 0,
+    "name": "Tiger Band",
+    "quality": 2,
+    "stats": {
+     "ITEM_MOD_SPIRIT_SHORT": 5,
+     "ITEM_MOD_STRENGTH_SHORT": 5
+    },
+    "subclassID": 0,
+    "tooltip": [
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0.1176470592617989,
+      "text": "Tiger Band"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Binds when picked up"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Finger"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+5 Strength"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+5 Spirit"
+     },
+     {
+      "b": 0,
+      "g": 0.8235294222831726,
+      "r": 1,
+      "text": ""
+     }
+    ],
+    "observer": {
+     "build": "71139",
+     "class": "PRIEST",
+     "classLocal": "Priest",
+     "date": "2026-11-30",
+     "faction": "Horde",
+     "level": 56
+    },
+    "ingested": "2026-11-30"
+   }
+  },
+  "6750": {
+   "PRIEST-Horde": {
+    "bindType": 1,
+    "classID": 4,
+    "equipLoc": "INVTYPE_FINGER",
+    "exists": true,
+    "itemID": 6750,
+    "itemLevel": 32,
+    "itemSubType": "Miscellaneous",
+    "itemType": "Armor",
+    "loaded": true,
+    "minLevel": 0,
+    "name": "Snake Hoop",
+    "quality": 2,
+    "stats": {
+     "ITEM_MOD_INTELLECT_SHORT": 5,
+     "ITEM_MOD_SPELL_POWER_SHORT": 6
+    },
+    "subclassID": 0,
+    "tooltip": [
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0.1176470592617989,
+      "text": "Snake Hoop"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Binds when picked up"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Finger"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+5 Intellect"
+     },
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0,
+      "text": "Equip: Increases damage and healing done by magical spells and effects by up to 6."
+     },
+     {
+      "b": 0,
+      "g": 0.8235294222831726,
+      "r": 1,
+      "text": ""
+     }
+    ],
+    "observer": {
+     "build": "71139",
+     "class": "PRIEST",
+     "classLocal": "Priest",
+     "date": "2026-11-30",
+     "faction": "Horde",
+     "level": 56
+    },
+    "ingested": "2026-11-30"
+   }
+  },
+  "7750": {
+   "PRIEST-Horde": {
+    "bindType": 1,
+    "classID": 4,
+    "equipLoc": "INVTYPE_SHOULDER",
+    "exists": true,
+    "itemID": 7750,
+    "itemLevel": 35,
+    "itemSubType": "Cloth",
+    "itemType": "Armor",
+    "loaded": true,
+    "minLevel": 0,
+    "name": "Mantle of Woe",
+    "quality": 2,
+    "stats": {
+     "ITEM_MOD_INTELLECT_SHORT": 8,
+     "ITEM_MOD_SPELL_POWER_SHORT": 3,
+     "RESISTANCE0_NAME": 68
+    },
+    "subclassID": 1,
+    "tooltip": [
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0.1176470592617989,
+      "text": "Mantle of Woe"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Binds when picked up"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Shoulder"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "35 Armor"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+8 Intellect"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+33 Armor"
+     },
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0,
+      "text": "Equip: Increases damage and healing done by magical spells and effects by up to 3."
+     },
+     {
+      "b": 0,
+      "g": 0.8235294222831726,
+      "r": 1,
+      "text": ""
+     }
+    ],
+    "observer": {
+     "build": "71139",
+     "class": "PRIEST",
+     "classLocal": "Priest",
+     "date": "2026-11-30",
+     "faction": "Horde",
+     "level": 56
+    },
+    "ingested": "2026-11-30"
+   }
+  },
+  "9609": {
+   "PRIEST-Horde": {
+    "bindType": 1,
+    "classID": 4,
+    "equipLoc": "INVTYPE_HAND",
+    "exists": true,
+    "itemID": 9609,
+    "itemLevel": 32,
+    "itemSubType": "Cloth",
+    "itemType": "Armor",
+    "loaded": true,
+    "minLevel": 0,
+    "name": "Shilly Mitts",
+    "quality": 2,
+    "stats": {
+     "ITEM_MOD_SPELL_POWER_SHORT": 5,
+     "ITEM_MOD_SPIRIT_SHORT": 6,
+     "RESISTANCE0_NAME": 68
+    },
+    "subclassID": 1,
+    "tooltip": [
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0.1176470592617989,
+      "text": "Shilly Mitts"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Binds when picked up"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Hands"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "28 Armor"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+6 Spirit"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+40 Armor"
+     },
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0,
+      "text": "Equip: Increases damage and healing done by magical spells and effects by up to 5."
+     },
+     {
+      "b": 0,
+      "g": 0.8235294222831726,
+      "r": 1,
+      "text": ""
+     }
+    ],
+    "observer": {
+     "build": "71139",
+     "class": "PRIEST",
+     "classLocal": "Priest",
+     "date": "2026-11-30",
+     "faction": "Horde",
+     "level": 56
+    },
+    "ingested": "2026-11-30"
+   }
+  },
+  "274078": {
+   "PRIEST-Horde": {
+    "bindType": 1,
+    "classID": 4,
+    "equipLoc": "INVTYPE_FINGER",
+    "exists": true,
+    "itemID": 274078,
+    "itemLevel": 32,
+    "itemSubType": "Miscellaneous",
+    "itemType": "Armor",
+    "loaded": true,
+    "minLevel": 0,
+    "name": "Boar Signet",
+    "quality": 2,
+    "stats": {
+     "ITEM_MOD_BLOCK_RATING_SHORT": 5,
+     "ITEM_MOD_STAMINA_SHORT": 5
+    },
+    "subclassID": 0,
+    "tooltip": [
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0.1176470592617989,
+      "text": "Boar Signet"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Binds when picked up"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "Finger"
+     },
+     {
+      "b": 1,
+      "g": 1,
+      "r": 1,
+      "text": "+5 Stamina"
+     },
+     {
+      "b": 0,
+      "g": 1,
+      "r": 0,
+      "text": "Equip: Increases your chance to Block attacks with a shield by 1.0%."
+     },
+     {
+      "b": 0,
+      "g": 0.8235294222831726,
+      "r": 1,
+      "text": ""
+     }
+    ],
+    "observer": {
+     "build": "71139",
+     "class": "PRIEST",
+     "classLocal": "Priest",
+     "date": "2026-11-30",
+     "faction": "Horde",
+     "level": 56
+    },
+    "ingested": "2026-11-30"
+   }
+  }
+ }
+}

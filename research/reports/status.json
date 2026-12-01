@@ -1,0 +1,4476 @@
+{
+ "dataVersion": "2026.11.19-empty",
+ "generated": "2026-11-30",
+ "totals": {
+  "verified": 0,
+  "failed": 0,
+  "pending": 0,
+  "needs-id": 16,
+  "none": 1,
+  "missing": 11917
+ },
+ "total": 11934,
+ "perSpec": [
+  {
+   "class": "WARRIOR",
+   "spec": "arms",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "arms",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "fury",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "fury",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "protection",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "protection",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PALADIN",
+   "spec": "holy",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PALADIN",
+   "spec": "holy",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PALADIN",
+   "spec": "protection",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PALADIN",
+   "spec": "protection",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PALADIN",
+   "spec": "retribution",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PALADIN",
+   "spec": "retribution",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "HUNTER",
+   "spec": "beastmastery",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "HUNTER",
+   "spec": "beastmastery",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "HUNTER",
+   "spec": "marksmanship",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "HUNTER",
+   "spec": "marksmanship",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "HUNTER",
+   "spec": "survival",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "HUNTER",
+   "spec": "survival",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "ROGUE",
+   "spec": "assassination",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "ROGUE",
+   "spec": "assassination",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "ROGUE",
+   "spec": "combat",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "ROGUE",
+   "spec": "combat",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "ROGUE",
+   "spec": "subtlety",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "ROGUE",
+   "spec": "subtlety",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PRIEST",
+   "spec": "discipline",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PRIEST",
+   "spec": "discipline",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PRIEST",
+   "spec": "holy",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PRIEST",
+   "spec": "holy",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 16,
+   "none": 1,
+   "missing": 204
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "elemental",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "elemental",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "enhancement",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "enhancement",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "restoration",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "restoration",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "MAGE",
+   "spec": "arcane",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "MAGE",
+   "spec": "arcane",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "MAGE",
+   "spec": "fire",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "MAGE",
+   "spec": "fire",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "MAGE",
+   "spec": "frost",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "MAGE",
+   "spec": "frost",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "affliction",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "affliction",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "demonology",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "demonology",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "destruction",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "destruction",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "DRUID",
+   "spec": "balance",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "DRUID",
+   "spec": "balance",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "DRUID",
+   "spec": "feral",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "DRUID",
+   "spec": "feral",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "DRUID",
+   "spec": "restoration",
+   "faction": "Alliance",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  },
+  {
+   "class": "DRUID",
+   "spec": "restoration",
+   "faction": "Horde",
+   "verified": 0,
+   "failed": 0,
+   "pending": 0,
+   "needs-id": 0,
+   "none": 0,
+   "missing": 221
+  }
+ ],
+ "coverageBy": {
+  "class": [
+   {
+    "key": "WARRIOR",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "PALADIN",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "HUNTER",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "ROGUE",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "PRIEST",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 16,
+    "none": 1,
+    "missing": 1309,
+    "total": 1326
+   },
+   {
+    "key": "SHAMAN",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "MAGE",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "WARLOCK",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   },
+   {
+    "key": "DRUID",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 1326,
+    "total": 1326
+   }
+  ],
+  "spec": [
+   {
+    "key": "WARRIOR.arms",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "WARRIOR.fury",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "WARRIOR.protection",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "PALADIN.holy",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "PALADIN.protection",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "PALADIN.retribution",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "HUNTER.beastmastery",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "HUNTER.marksmanship",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "HUNTER.survival",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "ROGUE.assassination",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "ROGUE.combat",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "ROGUE.subtlety",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "PRIEST.discipline",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "PRIEST.holy",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "PRIEST.shadow",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 16,
+    "none": 1,
+    "missing": 425,
+    "total": 442
+   },
+   {
+    "key": "SHAMAN.elemental",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "SHAMAN.enhancement",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "SHAMAN.restoration",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "MAGE.arcane",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "MAGE.fire",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "MAGE.frost",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "WARLOCK.affliction",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "WARLOCK.demonology",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "WARLOCK.destruction",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "DRUID.balance",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "DRUID.feral",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   },
+   {
+    "key": "DRUID.restoration",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 442,
+    "total": 442
+   }
+  ],
+  "faction": [
+   {
+    "key": "Alliance",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 5967,
+    "total": 5967
+   },
+   {
+    "key": "Horde",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 16,
+    "none": 1,
+    "missing": 5950,
+    "total": 5967
+   }
+  ],
+  "bracket": [
+   {
+    "key": "01-05",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "06-10",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "11-15",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "16-20",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "21-25",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "26-30",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "31-35",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 16,
+    "none": 1,
+    "missing": 901,
+    "total": 918
+   },
+   {
+    "key": "36-40",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "41-45",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "46-50",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "51-55",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "56-59",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   },
+   {
+    "key": "60",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 0,
+    "missing": 918,
+    "total": 918
+   }
+  ],
+  "slot": [
+   {
+    "key": "Head",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Neck",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Shoulder",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Back",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Chest",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Wrist",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Hands",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Waist",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Legs",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Feet",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Finger0",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Finger1",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Trinket0",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Trinket1",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "MainHand",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "SecondaryHand",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 0,
+    "none": 1,
+    "missing": 701,
+    "total": 702
+   },
+   {
+    "key": "Ranged",
+    "verified": 0,
+    "failed": 0,
+    "pending": 0,
+    "needs-id": 1,
+    "none": 0,
+    "missing": 701,
+    "total": 702
+   }
+  ]
+ },
+ "researchGaps": [
+  {
+   "class": "WARRIOR",
+   "spec": "arms",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "arms",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "fury",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "fury",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "protection",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARRIOR",
+   "spec": "protection",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PALADIN",
+   "spec": "holy",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PALADIN",
+   "spec": "holy",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PALADIN",
+   "spec": "protection",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PALADIN",
+   "spec": "protection",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PALADIN",
+   "spec": "retribution",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PALADIN",
+   "spec": "retribution",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "HUNTER",
+   "spec": "beastmastery",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "HUNTER",
+   "spec": "beastmastery",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "HUNTER",
+   "spec": "marksmanship",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "HUNTER",
+   "spec": "marksmanship",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "HUNTER",
+   "spec": "survival",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "HUNTER",
+   "spec": "survival",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "ROGUE",
+   "spec": "assassination",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "ROGUE",
+   "spec": "assassination",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "ROGUE",
+   "spec": "combat",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "ROGUE",
+   "spec": "combat",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "ROGUE",
+   "spec": "subtlety",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "ROGUE",
+   "spec": "subtlety",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PRIEST",
+   "spec": "discipline",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PRIEST",
+   "spec": "discipline",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PRIEST",
+   "spec": "holy",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PRIEST",
+   "spec": "holy",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "elemental",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "elemental",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "enhancement",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "enhancement",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "restoration",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "SHAMAN",
+   "spec": "restoration",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "MAGE",
+   "spec": "arcane",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "MAGE",
+   "spec": "arcane",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "MAGE",
+   "spec": "fire",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "MAGE",
+   "spec": "fire",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "MAGE",
+   "spec": "frost",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "MAGE",
+   "spec": "frost",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "affliction",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "affliction",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "demonology",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "demonology",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "destruction",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "WARLOCK",
+   "spec": "destruction",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "DRUID",
+   "spec": "balance",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "DRUID",
+   "spec": "balance",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "DRUID",
+   "spec": "feral",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "DRUID",
+   "spec": "feral",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "DRUID",
+   "spec": "restoration",
+   "faction": "Alliance",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  },
+  {
+   "class": "DRUID",
+   "spec": "restoration",
+   "faction": "Horde",
+   "unresearchedBrackets": [
+    "01-05",
+    "06-10",
+    "11-15",
+    "16-20",
+    "21-25",
+    "26-30",
+    "31-35",
+    "36-40",
+    "41-45",
+    "46-50",
+    "51-55",
+    "56-59",
+    "60"
+   ],
+   "missingSlots": {}
+  }
+ ],
+ "queue": {
+  "ids": 6,
+  "wanted": 29
+ },
+ "items": {
+  "counts": {
+   "observed": 6,
+   "name-mismatch": 0,
+   "not-loaded": 0,
+   "not-on-client": 0,
+   "not-observed": 0,
+   "needs-id": 29
+  },
+  "total": 35,
+  "list": [
+   {
+    "itemID": 274078,
+    "name": "Boar Signet",
+    "uses": {
+     "pick": 0,
+     "alt": 0,
+     "inspect": 1
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.inspect"
+    ],
+    "status": "observed",
+    "observers": [
+     "PRIEST-Horde"
+    ],
+    "client": {
+     "name": "Boar Signet",
+     "equipLoc": "INVTYPE_FINGER",
+     "itemLevel": 32,
+     "minLevel": 0,
+     "quality": 2,
+     "stats": {
+      "ITEM_MOD_BLOCK_RATING_SHORT": 5,
+      "ITEM_MOD_STAMINA_SHORT": 5
+     },
+     "levelReported": false
+    }
+   },
+   {
+    "itemID": 7750,
+    "name": "Mantle of Woe",
+    "uses": {
+     "pick": 0,
+     "alt": 0,
+     "inspect": 1
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.inspect"
+    ],
+    "status": "observed",
+    "observers": [
+     "PRIEST-Horde"
+    ],
+    "client": {
+     "name": "Mantle of Woe",
+     "equipLoc": "INVTYPE_SHOULDER",
+     "itemLevel": 35,
+     "minLevel": 0,
+     "quality": 2,
+     "stats": {
+      "ITEM_MOD_INTELLECT_SHORT": 8,
+      "ITEM_MOD_SPELL_POWER_SHORT": 3,
+      "RESISTANCE0_NAME": 68
+     },
+     "levelReported": false
+    }
+   },
+   {
+    "itemID": 6748,
+    "name": "Monkey Ring",
+    "uses": {
+     "pick": 0,
+     "alt": 0,
+     "inspect": 1
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.inspect"
+    ],
+    "status": "observed",
+    "observers": [
+     "PRIEST-Horde"
+    ],
+    "client": {
+     "name": "Monkey Ring",
+     "equipLoc": "INVTYPE_FINGER",
+     "itemLevel": 32,
+     "minLevel": 0,
+     "quality": 2,
+     "stats": {
+      "ITEM_MOD_AGILITY_SHORT": 5,
+      "ITEM_MOD_SPIRIT_SHORT": 5
+     },
+     "levelReported": false
+    }
+   },
+   {
+    "itemID": 9609,
+    "name": "Shilly Mitts",
+    "uses": {
+     "pick": 0,
+     "alt": 0,
+     "inspect": 1
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.inspect"
+    ],
+    "status": "observed",
+    "observers": [
+     "PRIEST-Horde"
+    ],
+    "client": {
+     "name": "Shilly Mitts",
+     "equipLoc": "INVTYPE_HAND",
+     "itemLevel": 32,
+     "minLevel": 0,
+     "quality": 2,
+     "stats": {
+      "ITEM_MOD_SPELL_POWER_SHORT": 5,
+      "ITEM_MOD_SPIRIT_SHORT": 6,
+      "RESISTANCE0_NAME": 68
+     },
+     "levelReported": false
+    }
+   },
+   {
+    "itemID": 6750,
+    "name": "Snake Hoop",
+    "uses": {
+     "pick": 0,
+     "alt": 0,
+     "inspect": 1
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.inspect"
+    ],
+    "status": "observed",
+    "observers": [
+     "PRIEST-Horde"
+    ],
+    "client": {
+     "name": "Snake Hoop",
+     "equipLoc": "INVTYPE_FINGER",
+     "itemLevel": 32,
+     "minLevel": 0,
+     "quality": 2,
+     "stats": {
+      "ITEM_MOD_INTELLECT_SHORT": 5,
+      "ITEM_MOD_SPELL_POWER_SHORT": 6
+     },
+     "levelReported": false
+    }
+   },
+   {
+    "itemID": 6749,
+    "name": "Tiger Band",
+    "uses": {
+     "pick": 0,
+     "alt": 0,
+     "inspect": 1
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.inspect"
+    ],
+    "status": "observed",
+    "observers": [
+     "PRIEST-Horde"
+    ],
+    "client": {
+     "name": "Tiger Band",
+     "equipLoc": "INVTYPE_FINGER",
+     "itemLevel": 32,
+     "minLevel": 0,
+     "quality": 2,
+     "stats": {
+      "ITEM_MOD_SPIRIT_SHORT": 5,
+      "ITEM_MOD_STRENGTH_SHORT": 5
+     },
+     "levelReported": false
+    }
+   },
+   {
+    "itemID": null,
+    "name": "Acidic Walkers",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Feet"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Agamaggan's Clutch",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Finger1"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Band of Thorns",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Finger1"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Beguiler Robes",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Chest"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Belt of Arugal",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Waist"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Blighted Leggings",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Legs"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Bloodmage Mantle",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Shoulder"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Death Prophet Spine",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.MainHand"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Death Speaker Mantle",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Shoulder"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Death Speaker Robes",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Chest"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Electrocutioner Lagnut",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Finger0"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Electromagnetic Gigaflux Reactivator",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Head"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Embalmed Shroud",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Head"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Gaze Dreamer Pants",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Legs"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Ghamoo-ra's Bind",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Waist"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Glowing Thresher Cape",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Back"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Gyromatic Icemaker",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Ranged"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Hotshot Pilot's Gloves",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Hands"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Hydrocane",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.MainHand"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Necrology Robes",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Chest"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Necrotic Wand",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Ranged"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Nightsky Wristbands",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Wrist"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Roogug's Severed Head",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Trinket0"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Scorn's Icy Choker",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Neck"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Spidertank Oilrag",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Wrist"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Staff of the Shade",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.MainHand"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Stygian Bone Amulet",
+    "uses": {
+     "pick": 0,
+     "alt": 1,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Neck"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Thornweaver Drape",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Back"
+    ],
+    "status": "needs-id",
+    "observers": []
+   },
+   {
+    "itemID": null,
+    "name": "Worgenbane Talisman",
+    "uses": {
+     "pick": 1,
+     "alt": 0,
+     "inspect": 0
+    },
+    "cells": [
+     "PRIEST.shadow.Horde.31-35.Trinket1"
+    ],
+    "status": "needs-id",
+    "observers": []
+   }
+  ]
+ },
+ "cells": [
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Head",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Electromagnetic Gigaflux Reactivator",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Embalmed Shroud",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Neck",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Scorn's Icy Choker",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Stygian Bone Amulet",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Shoulder",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Bloodmage Mantle",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Death Speaker Mantle",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Back",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Thornweaver Drape",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Glowing Thresher Cape",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Chest",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Beguiler Robes",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Death Speaker Robes",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt2",
+     "name": "Necrology Robes",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Wrist",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Spidertank Oilrag",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Nightsky Wristbands",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Hands",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Hotshot Pilot's Gloves",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Waist",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Belt of Arugal",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Ghamoo-ra's Bind",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Legs",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Blighted Leggings",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Gaze Dreamer Pants",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Feet",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Acidic Walkers",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Finger0",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Electrocutioner Lagnut",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Finger1",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Agamaggan's Clutch",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Band of Thorns",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Trinket0",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Roogug's Severed Head",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Trinket1",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Worgenbane Talisman",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "MainHand",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Staff of the Shade",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Death Prophet Spine",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt2",
+     "name": "Hydrocane",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "SecondaryHand",
+   "status": "none",
+   "items": []
+  },
+  {
+   "class": "PRIEST",
+   "spec": "shadow",
+   "faction": "Horde",
+   "bracket": "31-35",
+   "slot": "Ranged",
+   "status": "needs-id",
+   "items": [
+    {
+     "role": "pick",
+     "name": "Necrotic Wand",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    },
+    {
+     "role": "alt1",
+     "name": "Gyromatic Icemaker",
+     "itemID": null,
+     "provider": "pocketbis",
+     "status": "pending",
+     "checks": [
+      {
+       "detail": "no item ID yet",
+       "id": "itemID",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "name",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "slot",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "level",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "class",
+       "result": "pending"
+      },
+      {
+       "detail": "needs client facts",
+       "id": "faction",
+       "result": "pending"
+      },
+      {
+       "detail": "dungeon (1 citation)",
+       "id": "source",
+       "result": "pass"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

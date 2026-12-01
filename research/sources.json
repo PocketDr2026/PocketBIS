@@ -1,0 +1,66 @@
+{
+  "_comment": "Reference sites and what PocketBIS may do with each. tools/pbis-data.js build rejects any citation whose site is not listed here with use = \"cite\". Terms were checked on 2026-11-20; re-check before relying on a site again.",
+  "_providers": "Who chose a recommendation (its pick), as opposed to sites that confirm facts (sites, below). Every curated item has a provider (default: pocketbis). kind 'own' = PocketBIS's own picks; 'contributor' = an independent curator who agreed to a license (needs license + agreed date); 'licensed' = a third party whose picks may be used only under a written grant (grant: { date, from, scope, redistribute: true, attribution }). A licensed provider with grant null, revoked, or redistribute false cannot be imported, and build fails while any curated item still names it. The game credits the provider of each recommendation by name.",
+  "providers": {
+    "pocketbis": {
+      "kind": "own",
+      "name": "PocketBIS curated recommendations",
+      "license": "Original PocketBIS selections. Item ID, name, slot, required level, class and faction checked on the WoW: Forever client with /pbis verify; acquisition sources cross-checked fact by fact against the cited sites (see research/curated).",
+      "url": "https://github.com/PocketDr2026/PocketBIS",
+      "method": "Original PocketBIS selection; see the method stated in each curated file.",
+      "notes": "No third-party BIS or gear-ranking list was copied."
+    },
+    "timesaver": {
+      "kind": "licensed",
+      "name": "TimeSaver",
+      "site": "timesaver",
+      "url": "https://timesaver.gg",
+      "method": "TimeSaver's own leveling gear guides.",
+      "grant": null,
+      "notes": "Permission requested? Not yet: draft in docs/licensing/TimeSaver-request.md. When a written reply grants it, fill grant with the reply's date, sender, exact scope, redistribute (true only if shipping inside the addon is allowed) and the attribution wording asked for."
+    }
+  },
+  "sites": {
+    "client": {
+      "name": "WoW: Forever client (via /pbis verify)",
+      "url": "https://worldofwarcraft.blizzard.com",
+      "use": "cite",
+      "terms": "Facts read from the player's own client at runtime; stored as evidence, never redistributed as a dump."
+    },
+    "wowsrc": {
+      "name": "WoW Source (wowsrc.com)",
+      "url": "https://wowsrc.com",
+      "use": "cite",
+      "terms": "No terms page (404 on 2026-11-20). robots.txt: 'Crawl it freely'. About: data generated from the game's files; game data property of Blizzard. Used only to cross-check individual facts (drop location, boss) with a link; no bulk copy.",
+      "checked": "2026-11-20"
+    },
+    "wowforevertalents": {
+      "name": "WoW Forever Talents (wowforevertalents.com)",
+      "url": "https://wowforevertalents.com",
+      "use": "cite",
+      "terms": "No terms page (404 on 2026-11-20). About: 'Game data (c) Blizzard Entertainment. Client tables via wago.tools.' robots.txt disallows /api/. Used only to cross-check individual facts (quest rewards, quest levels) with a link; no bulk copy.",
+      "checked": "2026-11-20"
+    },
+    "timesaver": {
+      "name": "TimeSaver (timesaver.gg)",
+      "url": "https://timesaver.gg",
+      "use": "forbidden",
+      "terms": "Terms s.8: all content owned by Firenova OU or its providers; no reuse license. Not used until written permission is granted (see docs/licensing/).",
+      "checked": "2026-11-19"
+    },
+    "foreverchanges": {
+      "name": "ForeverChanges (foreverchanges.pro)",
+      "url": "https://foreverchanges.pro",
+      "use": "forbidden",
+      "terms": "Terms (3 Nov 2026) forbid copying its compiled data wholesale; its BiS lists are its own editorial picks. Not cited; permission request drafted.",
+      "checked": "2026-11-20"
+    },
+    "wowf": {
+      "name": "wowf.io",
+      "url": "https://wowf.io",
+      "use": "forbidden",
+      "terms": "Terms (8 Nov 2026) s.6 forbid bulk collection to republish; publishes its own BiS rankings. Not cited.",
+      "checked": "2026-11-20"
+    }
+  }
+}

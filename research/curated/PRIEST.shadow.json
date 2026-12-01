@@ -1,0 +1,933 @@
+{
+  "class": "PRIEST",
+  "spec": "shadow",
+  "curator": "PocketBIS project (independent curation)",
+  "updated": "2026-11-20",
+  "method": "Original PocketBIS selection. No third-party BIS or gear-ranking list was read or copied. Candidates: priest-usable items from dungeons a level 31-35 Horde character runs (Scarlet Monastery, Razorfen Kraul, Gnomeregan, Shadowfang Keep, Blackfathom Deeps), as listed on the cited loot pages. Ranking rule for Shadow while leveling: shadow damage, then spell damage/spell power (both raise shadow spells), then Intellect and Spirit (mana and regeneration), then Stamina. Boss drops are preferred over trash drops when values are close, because they can be farmed. Stats are the cited page's, not the client's. Required level is unknown until /pbis verify reads it, so a pick that requires level 36+ fails the level check and is replaced by its alternative.",
+  "brackets": {
+    "31-35": {
+      "Horde": {
+        "Head": {
+          "pick": {
+            "name": "Electromagnetic Gigaflux Reactivator",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Gnomeregan",
+              "boss": "Mekgineer Thermaplugg"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/gnomeregan/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 36; armor 43, intellect 8, spirit 9, spell power 8"
+          },
+          "alternatives": [
+            {
+              "name": "Embalmed Shroud",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Scarlet Monastery",
+                "boss": "Fallen Champion"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/scarlet-monastery-graveyard/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 35; armor 42, stamina 7, spirit 12, spell damage 8, spell healing 24",
+              "notes": "Graveyard wing. wowsrc lists this boss; wowforevertalents' boss list for the dungeon does not include it. Confirm it spawns on Forever."
+            }
+          ],
+          "rationale": "Spell power 8 with Intellect and Spirit; the Shroud has equal damage but comes from a boss Forever may not spawn.",
+          "research": [
+            "Item level 36 may mean a required level above 35; if so the Embalmed Shroud becomes the pick."
+          ]
+        },
+        "Neck": {
+          "pick": {
+            "name": "Scorn's Icy Choker",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Scarlet Monastery",
+              "boss": "Scorn"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/scarlet-monastery-graveyard/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 35; stamina 5, intellect 6, spell power 7",
+            "notes": "Graveyard wing. wowsrc lists this boss; wowforevertalents' boss list for the dungeon does not include it. Confirm it spawns on Forever."
+          },
+          "alternatives": [
+            {
+              "name": "Stygian Bone Amulet",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Razorfen Kraul",
+                "boss": "Blind Hunter"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 34; stamina 4, spell power 5, spell damage vs undead 12",
+              "notes": "wowsrc lists this boss; wowforevertalents' boss list for the dungeon does not include it. Confirm it spawns on Forever."
+            }
+          ],
+          "rationale": "Highest spell power of the necks found; the amulet is the fallback.",
+          "research": [
+            "Scorn is an event-only boss in some Classic versions. Confirm Scorn spawns in Forever's Scarlet Monastery Graveyard."
+          ]
+        },
+        "Shoulder": {
+          "pick": {
+            "name": "Bloodmage Mantle",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Scarlet Monastery",
+              "boss": "Bloodmage Thalnos"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/scarlet-monastery-graveyard/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 35; armor 38, intellect 9, spell power 9, hp5 9",
+            "notes": "Graveyard wing."
+          },
+          "alternatives": [
+            {
+              "name": "Death Speaker Mantle",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Razorfen Kraul",
+                "boss": "Death Speaker Jargba"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 32; armor 37, intellect 11, spell power 6"
+            }
+          ],
+          "rationale": "Spell power 9 from a regular boss.",
+          "research": [
+            "Mantle of Woe (7750, quest Vorrel's Revenge) is queued for inspection; its stats are not on either site."
+          ]
+        },
+        "Back": {
+          "pick": {
+            "name": "Thornweaver Drape",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Razorfen Kraul",
+              "boss": "Roogug"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 30; armor 24, spirit 6, spell power 7"
+          },
+          "alternatives": [
+            {
+              "name": "Glowing Thresher Cape",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Blackfathom Deeps",
+                "boss": "Old Serra'kis"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/blackfathom-deeps/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 29; armor 23, spirit 8, spell damage 3, spell healing 7"
+            }
+          ],
+          "rationale": "Spell power 7 is the most damage on a cloak found.",
+          "research": [
+            "No back item above item level 30 was found in these dungeons; check quest rewards and crafted cloaks."
+          ]
+        },
+        "Chest": {
+          "pick": {
+            "name": "Beguiler Robes",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Scarlet Monastery"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/scarlet-monastery-graveyard/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "trash drop"
+                ]
+              }
+            ],
+            "observed": "item level 34; intellect 12, spirit 8, spell power 9",
+            "notes": "Trash drop (no boss); the page shows no drop chance. Graveyard wing. The same trash table is listed for every Scarlet Monastery wing."
+          },
+          "alternatives": [
+            {
+              "name": "Death Speaker Robes",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Razorfen Kraul",
+                "boss": "Death Speaker Jargba"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 31; stamina 4, intellect 11, spell damage 7, spell healing 20"
+            },
+            {
+              "name": "Necrology Robes",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Shadowfang Keep"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/shadowfang-keep/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "trash drop"
+                  ]
+                }
+              ],
+              "observed": "item level 25; stamina 3, intellect 5, shadow resistance 5, shadow damage 14",
+              "notes": "Trash drop (no boss); the page shows no drop chance."
+            }
+          ],
+          "rationale": "Spell power 9 with 20 Intellect and Spirit. Death Speaker Robes are the farmable boss alternative; Necrology Robes have the most shadow damage but a low item level.",
+          "research": [
+            "Tailoring and quest chest pieces for 31-35 are not researched yet."
+          ]
+        },
+        "Wrist": {
+          "pick": {
+            "name": "Spidertank Oilrag",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Gnomeregan",
+              "boss": "Electrocutioner 6000"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/gnomeregan/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 34; armor 22, spell power 9, mp5 3"
+          },
+          "alternatives": [
+            {
+              "name": "Nightsky Wristbands",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Gnomeregan",
+                "boss": "Grubbis"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/gnomeregan/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 33; armor 20, intellect 6, spirit 3"
+            }
+          ],
+          "rationale": "Spell power 9 on a wrist slot."
+        },
+        "Hands": {
+          "pick": {
+            "name": "Hotshot Pilot's Gloves",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Gnomeregan"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/gnomeregan/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "trash drop"
+                ]
+              }
+            ],
+            "observed": "item level 32; armor 31, agility 4, stamina 5, intellect 8, spirit 5",
+            "notes": "Trash drop (no boss); the page shows no drop chance."
+          },
+          "rationale": "Only priest-usable hands found in these loot tables; no spell damage.",
+          "research": [
+            "Weak slot. Shilly Mitts (9609, quest Gyrodrillmatic Excavationators) is queued for inspection; check Horde availability and crafted gloves."
+          ]
+        },
+        "Waist": {
+          "pick": {
+            "name": "Belt of Arugal",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Shadowfang Keep",
+              "boss": "Archmage Arugal"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/shadowfang-keep/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 28; armor 26, agility 2, intellect 3, spirit 5, spell power 9"
+          },
+          "alternatives": [
+            {
+              "name": "Ghamoo-ra's Bind",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Blackfathom Deeps",
+                "boss": "Ghamoo-ra"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/blackfathom-deeps/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 27; armor 25, stamina 7, spell power 8"
+            }
+          ],
+          "rationale": "Spell power 9; no higher-level caster belt was found."
+        },
+        "Legs": {
+          "pick": {
+            "name": "Blighted Leggings",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Scarlet Monastery",
+              "boss": "Azshir the Sleepless"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/scarlet-monastery-graveyard/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 35; armor 45, spirit 14, shadow damage 19",
+            "notes": "Graveyard wing. wowsrc lists this boss; wowforevertalents' boss list for the dungeon does not include it. Confirm it spawns on Forever."
+          },
+          "alternatives": [
+            {
+              "name": "Gaze Dreamer Pants",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Blackfathom Deeps",
+                "boss": "Twilight Lord Kelris"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/blackfathom-deeps/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 28; armor 40, spirit 9, spell power 12"
+            }
+          ],
+          "rationale": "Shadow damage 19 is the largest Shadow bonus in the bracket."
+        },
+        "Feet": {
+          "pick": {
+            "name": "Acidic Walkers",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Gnomeregan",
+              "boss": "Viscous Fallout"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/gnomeregan/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 32; armor 34, intellect 8, spirit 4, nature resistance 5, spell power 5"
+          },
+          "rationale": "Only priest-usable caster boots found.",
+          "research": [
+            "Check quest-reward and crafted boots."
+          ]
+        },
+        "Finger0": {
+          "pick": {
+            "name": "Electrocutioner Lagnut",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Gnomeregan",
+              "boss": "Electrocutioner 6000"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/gnomeregan/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 34; stamina 4, spirit 7, spell damage 3, spell healing 9"
+          },
+          "rationale": "The only ring with spell damage found.",
+          "research": [
+            "Willix the Importer rings (6748 Monkey Ring, 6750 Snake Hoop, 6749 Tiger Band, 274078 Boar Signet) are queued for inspection."
+          ]
+        },
+        "Finger1": {
+          "pick": {
+            "name": "Agamaggan's Clutch",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Razorfen Kraul",
+              "boss": "Charlga Razorflank"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 35; stamina 5, spirit 6"
+          },
+          "alternatives": [
+            {
+              "name": "Band of Thorns",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Gnomeregan",
+                "boss": "Crowd Pummeler 9-60"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/gnomeregan/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 31; spirit 6"
+            }
+          ],
+          "rationale": "Stamina and Spirit; no second spell-damage ring was found."
+        },
+        "Trinket0": {
+          "pick": {
+            "name": "Roogug's Severed Head",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Razorfen Kraul",
+              "boss": "Roogug"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 30; spirit 6"
+          },
+          "rationale": "Spirit is the only useful stat on the trinkets found."
+        },
+        "Trinket1": {
+          "pick": {
+            "name": "Worgenbane Talisman",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Shadowfang Keep",
+              "boss": "Commander Springvale"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/shadowfang-keep/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 26; mp5 2"
+          },
+          "rationale": "Mana regeneration; weak slot.",
+          "research": [
+            "Trinkets are thin in this range; check quest rewards."
+          ]
+        },
+        "MainHand": {
+          "pick": {
+            "name": "Staff of the Shade",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Razorfen Kraul"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "trash drop"
+                ]
+              }
+            ],
+            "observed": "item level 27; two hand staff; stamina 15, shadow damage 37",
+            "notes": "Trash drop (no boss); the page shows no drop chance."
+          },
+          "alternatives": [
+            {
+              "name": "Death Prophet Spine",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Razorfen Kraul",
+                "boss": "Aggem Thorncurse"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/razorfen-kraul/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 31; two hand staff; stamina 11, spell damage 34"
+            },
+            {
+              "name": "Hydrocane",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Gnomeregan",
+                "boss": "Viscous Fallout"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/gnomeregan/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "boss"
+                  ]
+                }
+              ],
+              "observed": "item level 32; two hand staff; frost resistance 15, spell damage 36"
+            }
+          ],
+          "rationale": "Shadow damage 37 and Stamina 15 on a two-hand staff. Death Prophet Spine (34) is the farmable boss alternative.",
+          "research": [
+            "One-hand + off-hand option: Death Speaker Scepter (shadow damage 28) + Orb of the Forgotten Seer (spell power 14, item level 37) totals 42 if the Orb requires level 35 or lower. Re-evaluate once /pbis verify reads both required levels."
+          ]
+        },
+        "SecondaryHand": {
+          "none": "The main-hand pick is a two-hand staff."
+        },
+        "Ranged": {
+          "pick": {
+            "name": "Necrotic Wand",
+            "itemID": null,
+            "source": {
+              "type": "dungeon",
+              "instance": "Scarlet Monastery",
+              "boss": "Azshir the Sleepless"
+            },
+            "citations": [
+              {
+                "site": "wowsrc",
+                "url": "https://wowsrc.com/loot/scarlet-monastery-graveyard/",
+                "checked": "2026-11-20",
+                "facts": [
+                  "name",
+                  "slot",
+                  "armor/weapon type",
+                  "item level",
+                  "stats",
+                  "boss"
+                ]
+              }
+            ],
+            "observed": "item level 35; wand; dps 33.2, shadow resistance 4, spell damage 3, spell healing 9",
+            "notes": "Graveyard wing. wowsrc lists this boss; wowforevertalents' boss list for the dungeon does not include it. Confirm it spawns on Forever."
+          },
+          "alternatives": [
+            {
+              "name": "Gyromatic Icemaker",
+              "itemID": null,
+              "source": {
+                "type": "dungeon",
+                "instance": "Gnomeregan"
+              },
+              "citations": [
+                {
+                  "site": "wowsrc",
+                  "url": "https://wowsrc.com/loot/gnomeregan/",
+                  "checked": "2026-11-20",
+                  "facts": [
+                    "name",
+                    "slot",
+                    "armor/weapon type",
+                    "item level",
+                    "stats",
+                    "trash drop"
+                  ]
+                }
+              ],
+              "observed": "item level 31; wand; dps 30.4, frost resistance 5",
+              "notes": "Trash drop (no boss); the page shows no drop chance."
+            }
+          ],
+          "rationale": "Highest wand damage found."
+        }
+      }
+    }
+  },
+  "inspect": [
+    {
+      "itemID": 7750,
+      "name": "Mantle of Woe",
+      "bracket": "31-35",
+      "faction": "Horde",
+      "why": "Quest Vorrel's Revenge (quest level 33) reward; stats unknown",
+      "citations": [
+        {
+          "site": "wowforevertalents",
+          "url": "https://wowforevertalents.com/dungeons/scarlet-monastery/",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "itemID": 9609,
+      "name": "Shilly Mitts",
+      "bracket": "31-35",
+      "faction": "Horde",
+      "why": "Quest Gyrodrillmatic Excavationators (quest level 30) reward; stats and Horde availability unknown",
+      "citations": [
+        {
+          "site": "wowforevertalents",
+          "url": "https://wowforevertalents.com/dungeons/gnomeregan/",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "itemID": 6748,
+      "name": "Monkey Ring",
+      "bracket": "31-35",
+      "faction": "Horde",
+      "why": "Quest Willix the Importer reward; stats unknown",
+      "citations": [
+        {
+          "site": "wowforevertalents",
+          "url": "https://wowforevertalents.com/dungeons/razorfen-kraul/",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "itemID": 6750,
+      "name": "Snake Hoop",
+      "bracket": "31-35",
+      "faction": "Horde",
+      "why": "Quest Willix the Importer reward; stats unknown",
+      "citations": [
+        {
+          "site": "wowforevertalents",
+          "url": "https://wowforevertalents.com/dungeons/razorfen-kraul/",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "itemID": 6749,
+      "name": "Tiger Band",
+      "bracket": "31-35",
+      "faction": "Horde",
+      "why": "Quest Willix the Importer reward; stats unknown",
+      "citations": [
+        {
+          "site": "wowforevertalents",
+          "url": "https://wowforevertalents.com/dungeons/razorfen-kraul/",
+          "checked": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "itemID": 274078,
+      "name": "Boar Signet",
+      "bracket": "31-35",
+      "faction": "Horde",
+      "why": "Quest Willix the Importer reward (new in Forever); stats unknown",
+      "citations": [
+        {
+          "site": "wowforevertalents",
+          "url": "https://wowforevertalents.com/dungeons/razorfen-kraul/",
+          "checked": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

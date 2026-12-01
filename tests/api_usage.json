@@ -1,0 +1,161 @@
+{
+  "_comment": "Client globals and APIs PocketBIS uses, with evidence. DOC = Forever generated API docs (build 70959), CAP = forever-addon-kit capture (build 69893), SRC = used by Forever's own Blizzard UI. static_check.js verifies every entry against tests/reference/forever_ref.json when present.",
+  "globals": {
+    "CreateFrame": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "UIParent": {
+      "kind": "frame",
+      "evidence": "CAP"
+    },
+    "GameTooltip": {
+      "kind": "frame",
+      "evidence": "CAP; SetOwner/SetInventoryItem/SetItemByID used by SRC"
+    },
+    "CharacterFrame": {
+      "kind": "frame",
+      "evidence": "CAP; SRC Camelot/CharacterFrame.xml"
+    },
+    "PaperDollFrame": {
+      "kind": "frame",
+      "evidence": "CAP; SRC Camelot/PaperDollFrame.xml"
+    },
+    "DEFAULT_CHAT_FRAME": {
+      "kind": "table",
+      "evidence": "SRC (global chat frame reference used throughout FrameXML)"
+    },
+    "issecretvalue": {
+      "kind": "function",
+      "evidence": "CAP; optional, guarded"
+    },
+    "UnitClass": {
+      "kind": "function",
+      "evidence": "DOC UnitDocumentation, CAP"
+    },
+    "UnitLevel": {
+      "kind": "function",
+      "evidence": "DOC, CAP"
+    },
+    "UnitFactionGroup": {
+      "kind": "function",
+      "evidence": "DOC, CAP"
+    },
+    "UnitName": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "UnitSex": {
+      "kind": "function",
+      "evidence": "CAP; SRC PaperDollFrame_SetLevel"
+    },
+    "GetRealmName": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "GetBuildInfo": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "InCombatLockdown": {
+      "kind": "function",
+      "evidence": "DOC RestrictedActions, CAP"
+    },
+    "GetTime": {
+      "kind": "function",
+      "evidence": "CAP; used only to detect a verification run whose timer stopped firing"
+    },
+    "IsAltKeyDown": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "GetInventorySlotInfo": {
+      "kind": "function",
+      "evidence": "DOC PaperDollInfo, CAP"
+    },
+    "GetInventoryItemID": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "GetInventoryItemLink": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "GetInventoryItemTexture": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "GetInventoryItemQuality": {
+      "kind": "function",
+      "evidence": "CAP"
+    },
+    "date": {
+      "kind": "function",
+      "evidence": "CAP (os.date alias in the WoW Lua environment); optional, /pbis verify only"
+    },
+    "ITEM_MIN_LEVEL": {
+      "kind": "constant",
+      "evidence": "client GlobalStrings tooltip format; optional, read via ns.Resolve, enUS fallback in Data/Verify.lua"
+    },
+    "ITEM_CLASSES_ALLOWED": {
+      "kind": "constant",
+      "evidence": "client GlobalStrings tooltip format; optional, read via ns.Resolve, enUS fallback in Data/Verify.lua"
+    },
+    "ITEM_RACES_ALLOWED": {
+      "kind": "constant",
+      "evidence": "client GlobalStrings tooltip format; optional, read via ns.Resolve, enUS fallback in Data/Verify.lua"
+    },
+    "ITEM_REQ_REPUTATION": {
+      "kind": "constant",
+      "evidence": "client GlobalStrings tooltip format; optional, read via ns.Resolve, enUS fallback in Data/Verify.lua"
+    },
+    "ITEM_REQ_SKILL": {
+      "kind": "constant",
+      "evidence": "client GlobalStrings tooltip format; optional, read via ns.Resolve, enUS fallback in Data/Verify.lua"
+    }
+  },
+  "namespaced": {
+    "C_Item.GetItemInfo": {
+      "evidence": "DOC ItemDocumentation, CAP"
+    },
+    "C_Item.GetItemInfoInstant": {
+      "evidence": "DOC, CAP"
+    },
+    "C_Item.GetItemIconByID": {
+      "evidence": "DOC, CAP"
+    },
+    "C_Item.GetItemNameByID": {
+      "evidence": "DOC, CAP"
+    },
+    "C_Item.RequestLoadItemDataByID": {
+      "evidence": "DOC, CAP"
+    },
+    "C_Item.GetItemQualityColor": {
+      "evidence": "DOC, CAP"
+    },
+    "C_Timer.After": {
+      "evidence": "CAP"
+    },
+    "C_SpecializationInfo.GetSpecialization": {
+      "evidence": "DOC SpecializationInfo; SRC Camelot PaperDollFrame.lua"
+    },
+    "C_SpecializationInfo.GetSpecializationInfo": {
+      "evidence": "DOC; SRC Camelot PaperDollFrame.lua"
+    },
+    "C_SpecializationInfo.IsSpecSelectionEnabled": {
+      "evidence": "DOC; SRC Camelot PaperDollFrame.lua"
+    },
+    "C_Item.DoesItemExistByID": {
+      "evidence": "DOC ItemDocumentation, CAP"
+    },
+    "C_Item.IsItemDataCachedByID": {
+      "evidence": "DOC, CAP"
+    },
+    "C_Item.GetItemStats": {
+      "evidence": "DOC (itemLink -> statTable), CAP"
+    },
+    "C_TooltipInfo.GetItemByID": {
+      "evidence": "DOC TooltipInfoDocumentation, CAP; SRC Blizzard_PerksProgramElements reads .lines[].leftText/leftColor"
+    }
+  }
+}

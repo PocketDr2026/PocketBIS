@@ -1,0 +1,78 @@
+-- Class, level, faction and specialization detection.
+
+test("detects class, level, faction and bracket for every class", function()
+  for _, token in ipairs({ "WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID" }) do
+    local _, ns = Mock.Boot({ class = token, level = 37, faction = "Alliance" })
+    local s = ns.Player.state
+    eq(s.classToken, token)
+    eq(s.class.token, token)
+    eq(s.level, 37)
+    eq(s.faction, "Alliance")
+    eq(s.bracket.id, "36-40")
+  end
+end)
+
+test("unknown class and neutral faction are reported, not guessed", function()
+  local _, ns = Mock.Boot({ class = "MONK", faction = "Neutral" })
+  local s = ns.Player.state
+  eq(s.class, nil)
+  eq(s.faction, nil)
+  eq(s.rawFaction, "Neutral")
+  eq(ns.Recommend.ForSlot("Head").status, "no-class")
+  contains(ns.Player.Describe(), "unknown class MONK")
+end)
+
+test("no spec until chosen when the client reports none", function()
+  local _, ns = Mock.Boot({ class = "PRIEST" })
+  eq(ns.Player.state.specKey, nil)
+  eq(ns.Player.state.specSource, "none")
+  eq(ns.Recommend.ForSlot("Head").status, "no-spec")
+end)
+
+test("client spec is suggested by name, then by tab index", function()
+  local _, ns = Mock.Boot({ class = "PRIEST", specIndex = 3, specName = "Shadow" })
+  eq(ns.Player.state.specKey, "shadow"); eq(ns.Player.state.specSource, "suggested"); eq(ns.Player.state.clientSpecHow, "client:name")
+  local _, ns2 = Mock.Boot({ class = "HUNTER", specIndex = 1, specName = "Beast Mastery" })
+  eq(ns2.Player.state.specKey, "beastmastery")
+  local _, ns3 = Mock.Boot({ class = "MAGE", specIndex = 2, specName = "Feuer" })
+  eq(ns3.Player.state.specKey, "fire"); eq(ns3.Player.state.clientSpecHow, "client:index")
+  local _, ns4 = Mock.Boot({ class = "MAGE", specIndex = 2, specName = "Fire", specEnabled = false })
+  eq(ns4.Player.state.specKey, nil, "spec selection disabled for class")
+end)
+
+test("manual spec wins, is per character, and survives reload", function()
+  local client, ns = Mock.Boot({ class = "PRIEST", specIndex = 3, specName = "Shadow" })
+  ok(ns.Player.SetSpec("Holy"))
+  eq(ns.Player.state.specKey, "holy"); eq(ns.Player.state.specSource, "manual")
+  local saved = Mock.Deserialize(Mock.Serialize(client.env.PocketBISDB))
+  local _, ns2 = Mock.Boot({ class = "PRIEST", specIndex = 3, specName = "Shadow" }, saved)
+  eq(ns2.Player.state.specKey, "holy", "persisted")
+  local _, ns3 = Mock.Boot({ class = "PRIEST", name = "Alt", specIndex = 3, specName = "Shadow" }, saved)
+  eq(ns3.Player.state.specKey, "shadow", "other character unaffected")
+  ok(ns2.Player.SetSpec(nil))
+  eq(ns2.Player.state.specKey, "shadow"); eq(ns2.Player.state.specSource, "suggested")
+end)
+
+test("rejects a spec from another class and clears a stale saved spec", function()
+  local client, ns = Mock.Boot({ class = "WARRIOR" })
+  local good, why = ns.Player.SetSpec("shadow")
+  no(good); contains(why, "unknown specialization")
+  client.env.PocketBISDB.characters["Tester-Realm"].spec = "shadow"
+  ns.Player.Refresh()
+  eq(ns.Player.state.specKey, nil)
+  eq(client.env.PocketBISDB.characters["Tester-Realm"].spec, nil)
+end)
+
+test("level up moves to the next bracket", function()
+  local client, ns = Mock.Boot({ class = "PRIEST", level = 25 })
+  eq(ns.Player.state.bracket.id, "21-25")
+  client:Fire("PLAYER_LEVEL_UP", 26)
+  eq(ns.Player.state.level, 26)
+  eq(ns.Player.state.bracket.id, "26-30")
+end)
+
+test("secret values from the client are treated as unknown", function()
+  local _, ns = Mock.Boot({ class = "PRIEST", level = 30, secret = { [30] = true } })
+  eq(ns.Player.state.level, nil)
+  eq(ns.Recommend.ForSlot("Head").status, "no-spec")
+end)

@@ -1,0 +1,38 @@
+# Dependencies and test output
+node_modules/
+tests/results/
+# Generated from a local WoW: Forever client install (not redistributable)
+tests/reference/
+*.zip
+
+# Raw files received for import (may be licensed; only the hash is recorded in research/imports/log.json)
+research/imports/incoming/
+
+# Game account data: never commit SavedVariables or WTF folders
+WTF/
+SavedVariables/
+**/SavedVariables/*.lua
+*.lua.bak
+PocketBIS-backups/
+backups/
+*.bak
+*.orig
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Temporary files, caches and editor/OS files
+*.tmp
+*.log
+.cache/
+graphify-out/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

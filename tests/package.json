@@ -1,0 +1,16 @@
+{
+  "name": "pocketbis-tests",
+  "private": true,
+  "description": "Offline mock-client tests for PocketBIS. Not loaded by the game.",
+  "scripts": {
+    "static": "node static_check.js",
+    "test": "node run.js",
+    "mutate": "node mutate.js",
+    "all": "node static_check.js && node run.js && node test_tools.js && node mutate.js",
+    "tools": "node test_tools.js"
+  },
+  "devDependencies": {
+    "fengari": "0.1.4",
+    "luaparse": "0.3.1"
+  }
+}

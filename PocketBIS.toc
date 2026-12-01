@@ -1,0 +1,41 @@
+## Interface: 16001
+## Title: PocketBIS
+## Notes: Best-in-slot leveling gear assistant beside the character window for World of Warcraft: Forever.
+## Author: PocketDr2026
+## Version: 0.2.0-dev
+## SavedVariables: PocketBISDB
+
+# Core: namespace, safe API wrappers, diagnostics. Must load first.
+Core\Init.lua
+Core\Config.lua
+
+# Data: static definitions, then the generated gear database (header, per-class
+# entries, verify queue; written by tools/pbis-data.js build), then the validator.
+Data\Constants.lua
+Data\GearDatabase.lua
+Data\Gear\WARRIOR.lua
+Data\Gear\PALADIN.lua
+Data\Gear\HUNTER.lua
+Data\Gear\ROGUE.lua
+Data\Gear\PRIEST.lua
+Data\Gear\SHAMAN.lua
+Data\Gear\MAGE.lua
+Data\Gear\WARLOCK.lua
+Data\Gear\DRUID.lua
+Data\VerifyQueue.lua
+Data\Schema.lua
+
+# Logic: player detection, equipped items, recommendation lookup, client verification.
+Data\Player.lua
+Data\Equipment.lua
+Data\Recommend.lua
+Data\Verify.lua
+Data\Collector.lua
+
+# UI: panel, character window integration.
+UI\Panel.lua
+UI\CharacterHook.lua
+
+# Events and slash commands. Must load last.
+Core\Events.lua
+Core\Commands.lua
